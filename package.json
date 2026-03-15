@@ -12,6 +12,9 @@
   "dependencies": {
     "astro": "^2.0.15"
   },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  },
   "devDependencies": {
     "@iconify-json/fluent-emoji-flat": "^1.1.10",
     "@iconify-json/ic": "^1.1.13",
